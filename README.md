@@ -29,14 +29,14 @@ Student Task Manager is a beginner-friendly backend web application developed us
   - Bootstrap
   - jQuery
   - DataTables
-  - Modules
+  ## Modules
   - Student CRUD
   - Attendance
   - Tasks
   - Student Task Assignment
   - Reports
   - Authentication
-  - Learning Concepts
+  ## Learning Concepts
   - CRUD Operations
   - SQL Queries
   - INNER JOIN
