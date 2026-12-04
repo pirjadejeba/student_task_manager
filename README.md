@@ -16,11 +16,11 @@ Student Task Manager is a beginner-friendly backend web application developed us
   - Student Management
   - Attendance Management
   - Task Mangement
-  -Task Assignment
-  -Performance Reports
-  -Attendance Reports
-  -Login Authentication
-  -Dashboard Analytics
+  - Task Assignment
+  - Performance Reports
+  - Attendance Reports
+  - Login Authentication
+  - Dashboard Analytics
 ## Technologies Used
   - Python
   - Flask
