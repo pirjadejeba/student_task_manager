@@ -1,0 +1,100 @@
+
+create database student_task_manager;
+
+use student_task_manager;
+
+create table students
+(
+student_id int primary key auto_increment,
+first_name varchar(100),
+last_name varchar(100),
+gender varchar(20),
+mobile_number varchar(20),
+email varchar(100),
+course_name varchar(100),
+addmission_date date
+);
+
+insert into students
+(
+first_name,
+last_name,
+gender,
+mobile_number,
+email,
+course_name,
+addmission_date
+)
+values(
+'jeba',
+'pirjade',
+'female',
+'9209970445',
+'jeba@gmail.com',
+'python',
+curdate()
+);
+
+
+
+CREATE TABLE attendance
+(
+	attendance_id INT primary KEY auto_increment,
+    student_id INT,
+    attendance_date DATE,
+    attendance_status VARCHAR(20),
+    remarks TEXT,
+    foreign key (student_id)
+    references students(student_id)
+);
+
+
+create table tasks
+(
+	task_id int auto_increment primary key,
+    task_name varchar(100) not null,
+    due_date date,
+    maximun_marks int not null default 100 
+);
+
+
+CREATE TABLE student_task
+(
+    student_task_id int primary key auto_increment,
+    student_id int,
+    task_id int,
+    marks_obtained int,
+    submission_date date,
+    submission_status varchar(50),
+    remarks text,
+    foreign key (student_id)
+    references students(student_id),
+    foreign key (task_id)
+    references tasks(task_id)
+    );
+    
+    CREATE TABLE users
+(
+    user_id INT PRIMARY KEY AUTO_INCREMENT,
+    username VARCHAR(100),
+    password VARCHAR(100),
+    full_name VARCHAR(200)
+);
+
+INSERT INTO users
+(
+    username,
+    password,
+    full_name
+)
+VALUES
+(
+    'admin',
+    'admin123',
+    'System Administrator'
+);
+
+show tables;
+
+alter table tasks
+add column task_description text;
